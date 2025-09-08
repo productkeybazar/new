@@ -63,10 +63,11 @@ export function SiteHeader() {
                  <Logo />
               </div>
               {navLinks.map(link => (
-                <Link key={link.name} href={link.href} className="flex items-center gap-4 px-2.5 text-muted-foreground hover:text-foreground">
+                <Link key={link.href} href={link.href} className="flex items-center gap-4 px-2.5 text-muted-foreground hover:text-foreground">
                   {link.name}
                 </Link>
-              ))}
+                ))}
+
                <div className="mt-auto space-y-2">
                  {!user && (
                    <>

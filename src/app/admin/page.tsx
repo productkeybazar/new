@@ -76,7 +76,7 @@ function AdminDashboard() {
   const [isAddingProduct, setIsAddingProduct] = useState(false);
   const [editingProduct, setEditingProduct] = useState<Product | null>(null);
   const [isUpdatingProduct, setIsUpdatingProduct] = useState(false);
-  const [productCategories] = useState<string[]>(['Electronics', 'Fashion', 'Home Goods', 'Beauty']);
+const [productCategories] = useState<string[]>(['Windows key', 'Adobie key', 'Game keys', 'Other keys']);
   const [showNewCategoryInput, setShowNewCategoryInput] = useState(false);
 
 
@@ -434,7 +434,7 @@ function AdminDashboard() {
         </div>
         <div>
           <h1 className="text-3xl font-bold">Admin Dashboard</h1>
-          <p className="text-muted-foreground">Manage your e-commerce store.</p>
+         
         </div>
       </div>
       

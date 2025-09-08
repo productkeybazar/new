@@ -53,10 +53,10 @@ const HeroSection = () => (
 );
 
 const categories = [
-  { name: 'Electronics', href: '/products?category=electronics', image: 'https://picsum.photos/400/300', hint: 'modern gadgets' },
-  { name: 'Fashion', href: '/products?category=fashion', image: 'https://picsum.photos/400/300', hint: 'stylish clothing' },
-  { name: 'Home Goods', href: '/products?category=home', image: 'https://picsum.photos/400/300', hint: 'cozy interior' },
-  { name: 'Beauty', href: '/products?category=beauty', image: 'https://picsum.photos/400/300', hint: 'cosmetics products' },
+  { name: 'Windows key', href: '/products?category=Windows key', image: 'https://picsum.photos/400/300', hint: 'modern gadgets' },
+  { name: 'Adobie key', href: '/products?category=Adobie key', image: 'https://picsum.photos/400/300', hint: 'stylish clothing' },
+  { name: 'Game keys', href: '/products?category=Game keys', image: 'https://picsum.photos/400/300', hint: 'cozy interior' },
+  { name: 'Other keys', href: '/products?category=Other keys', image: 'https://picsum.photos/400/300', hint: 'cosmetics products' },
 ];
 
 const FeaturedCategories = () => (
@@ -153,7 +153,7 @@ export default function Home() {
     fetchProducts();
   }, []);
 
-  const featuredProducts = products.filter(p => p.category === 'windows').slice(0, 8);
+  const featuredProducts = products.filter(p => p.category === 'Windows key').slice(0, 8);
   const trendingProducts = products.slice(0, 8);
 
   return (
